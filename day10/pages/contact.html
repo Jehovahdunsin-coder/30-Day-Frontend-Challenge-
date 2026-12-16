@@ -7,15 +7,14 @@
 
     <title>Contact Me</title>
 
-    <!-- External CSS -->
-    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 
 <body>
 
     <header>
-        <h1 id="main-title">Contact Me</h1>
-        <p>I'd love to hear from you!</p>
+        <h1>Get in Touch</h1>
+        <p>I'd be happy to hear from you.</p>
     </header>
 
     <nav>
@@ -26,8 +25,8 @@
 
     <main>
 
-        <section class="card">
-            <h2>Get in Touch</h2>
+        <section class="content">
+            <h2>Contact Information</h2>
 
             <p>Email:
                 <a href="mailto:jehovahdunsinolayinka@gmail.com">
@@ -35,34 +34,29 @@
                 </a>
             </p>
 
+            <p>Feel free to contact me for enquiries,
+                collaborations or opportunities.
+            </p>
+        </section>
+
+        <section class="content">
+            <h2>Send Me a Message</h2>
+
             <form action="#" method="post">
 
-                <label for="name">Your Name:</label>
-                <input type="text" id="name" name="name" required>
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name" required>
 
-                <label for="email">Your Email:</label>
-                <input type="email" id="email" name="email" required>
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
 
-                <label for="reason">Reason for Contact:</label>
-                <select id="reason" name="reason">
-                    <option value="general">General Enquiry</option>
-                    <option value="work">Work Opportunity</option>
-                    <option value="other">Other</option>
-                </select>
-
-                <p>Preferred Contact Method:</p>
-
-                <input type="radio" id="email-contact"
-                       name="contact-method" value="email">
-                <label for="email-contact">Email</label>
-
-                <input type="radio" id="phone-contact"
-                       name="contact-method" value="phone">
-                <label for="phone-contact">Phone</label>
-
-                <label for="message">Your Message:</label>
+                <label for="message">Message</label>
                 <textarea id="message" name="message"
-                          rows="5" required></textarea>
+                          rows="5"
+                          placeholder="Write your message here"
+                          required></textarea>
 
                 <button type="submit">Send Message</button>
 
@@ -72,9 +66,8 @@
     </main>
 
     <footer>
-        <p>&copy; 2026 My CV Website</p>
+        <p>&copy; 2026 Olayinka JehovahDunsin Oreoluwa</p>
     </footer>
 
 </body>
 </html>
-
