@@ -1,9 +1,5 @@
 
-
-/* GENERAL PAGE STYLING */
-body {
-    background-color: #F4F7FB;
-}
+/* GENERAL STYLING */
 
 body {
     background-color: #F4F7FB;
@@ -21,6 +17,11 @@ h1 {
 }
 
 h2 {
+    color: #183B56;
+    margin-bottom: 15px;
+}
+
+h3 {
     color: #247BA0;
 }
 
@@ -43,8 +44,16 @@ h1, h2, h3 {
 /* HEADER */
 
 header {
-    background-color: #DCEAF7;
+    background-color: #E5EDF5;
     padding: 25px;
+    text-align: center;
+}
+
+/* NAVIGATION */
+
+nav {
+    background-color: #183B56;
+    padding: 15px;
     text-align: center;
 }
 
@@ -56,30 +65,20 @@ nav a {
     font-weight: bold;
 }
 
-/* NAVIGATION */
-
-nav {
-    background-color: #183B56;
-    padding: 15px;
-    text-align: center;
-}
-
 /* CLASS SELECTOR */
 
-.card {
+.card, .content {
     background-color: white;
-    margin: 20px auto;
-    padding: 20px;
     max-width: 800px;
-    border-radius: 10px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    margin: 20px auto;
+    padding: 22px;
+    border-radius: 6px;
 }
 
 /* ID SELECTOR */
 
 #main-title {
     color: #183B56;
-    font-size: 30px;
 }
 
 /* IMAGES AND VIDEOS */
@@ -87,25 +86,39 @@ nav {
 img, video {
     max-width: 100%;
     height: auto;
-    border-radius: 8px;
 }
 
-/* CONTACT FORM */
+/* FORM ELEMENTS */
 
-input, select, textarea {
+label {
     display: block;
-    width: 100%;
-    padding: 10px;
-    margin: 8px 0 15px;
-    box-sizing: border-box;
+    margin-top: 15px;
+    font-weight: bold;
 }
+
+input, textarea {
+    width: 100%;
+    padding: 11px;
+    margin-top: 7px;
+    border: 1px solid #CCCCCC;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* BUTTON */
 
 button {
     background-color: #183B56;
     color: white;
-    padding: 12px 20px;
     border: none;
-    border-radius: 5px;
+    padding: 12px 20px;
+    margin-top: 15px;
+    border-radius: 4px;
     cursor: pointer;
 }
 
@@ -115,5 +128,10 @@ footer {
     background-color: #183B56;
     color: white;
     text-align: center;
-    padding: 15px;
+    padding: 12px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 0;
 }
