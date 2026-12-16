@@ -1,1 +1,70 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Day 4 - My Media Page</title>
+</head>
+<body>
+
+  <nav>
+    <a href="./index.html">Home</a>
+  </nav>
+
+  <header>
+    <h1>Day 4 - Make A Page Come Alive With Media</h1>
+    <p>On this page, I added a photo, an audio clip, a video, and a YouTube video.</p>
+  </header>
+
+  <main>
+    <!-- 1. IMAGE WITH FIGURE + CLICKABLE LINK -->
+    <section>
+      <h2>My Photo</h2>
+      <p>Click the photo to see it bigger.</p>
+
+      <figure>
+        <a href="images/my-photo.jpg">
+          <img src="images/my-photo.jpg" alt="A smiling photo of me at home" width="300">
+        </a>
+        <figcaption>This is a photo of me smiling. I am learning HTML and enjoying it.</figcaption>
+      </figure>
+    </section>
+
+    <!-- 2. AUDIO -->
+    <section>
+      <h2>My Audio Greeting</h2>
+      <p>Press play to hear my greeting.</p>
+
+      <audio controls>
+        <source src="media/greeting.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+      </audio>
+    </section>
+
+    <!-- 3. VIDEO -->
+    <section>
+      <h2>My Short Video</h2>
+      <p>This is a short video I recorded.</p>
+
+      <video controls width="400">
+        <source src="media/intro.mp4" type="video/mp4">
+        Your browser does not support video.
+      </video>
+    </section>
+
+    <!-- 4. YOUTUBE EMBED -->
+    <section>
+      <h2>My Favourite YouTube Video</h2>
+      <p>This is a YouTube video I like about learning HTML.</p>
+
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/UB1O30fR-EE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 My Mini Site. Day 4 Challenge.</p>
+  </footer>
+
+</body>
+</html>
