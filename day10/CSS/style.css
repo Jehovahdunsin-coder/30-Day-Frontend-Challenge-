@@ -1,1 +1,116 @@
 
+
+/* GENERAL PAGE STYLING */
+
+body {
+    background-color: #F4F7FB;
+    font-family: Arial, sans-serif;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+/* ELEMENT SELECTORS */
+
+h1 {
+    color: #183B56;
+    text-align: center;
+}
+
+h2 {
+    color: #247BA0;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+a {
+    color: #247BA0;
+    text-decoration: none;
+}
+
+/* GROUP SELECTOR */
+
+h1, h2, h3 {
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+
+header {
+    background-color: #DCEAF7;
+    padding: 25px;
+    text-align: center;
+}
+
+/* DESCENDANT SELECTOR */
+
+nav a {
+    color: white;
+    margin: 12px;
+    font-weight: bold;
+}
+
+/* NAVIGATION */
+
+nav {
+    background-color: #183B56;
+    padding: 15px;
+    text-align: center;
+}
+
+/* CLASS SELECTOR */
+
+.card {
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 800px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* ID SELECTOR */
+
+#main-title {
+    color: #183B56;
+    font-size: 30px;
+}
+
+/* IMAGES AND VIDEOS */
+
+img, video {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* CONTACT FORM */
+
+input, select, textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #183B56;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #183B56;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
