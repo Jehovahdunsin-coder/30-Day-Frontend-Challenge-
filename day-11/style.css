@@ -1,13 +1,16 @@
 
-h1 {
+/* Parent styling */
+.box {
     color: blue;
+    font-family: Arial, sans-serif;
 }
 
-.heading {
-    color: green;
-}
-
-#title {
+/* Paragraph styling */
+p {
     color: red;
 }
 
+/* Class selector */
+.heading {
+    color: purple !important;
+}
