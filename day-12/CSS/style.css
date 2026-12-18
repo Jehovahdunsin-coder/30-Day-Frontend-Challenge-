@@ -172,4 +172,52 @@ footer {
 footer p {
     margin: 0;
 }
+/* Text alignment */
+.hero {
+    text-align: center;
+}
 
+/* Letter spacing */
+h2 {
+    letter-spacing: 2px;
+}
+
+/* Text transformation */
+nav a {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Section headings */
+h2 {
+    text-align: left;
+    text-transform: capitalize;
+}
+/* Hero section */
+.hero {
+    background-image: url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    padding: 80px 20px;
+}
+
+/* About section */
+.about {
+    background-color: #FFFFFF;
+    padding: 40px 20px;
+}
+
+/* Skills section */
+.skills {
+    background-color: #F4F7F5;
+    padding: 40px 20px;
+}
+
+/* Contact section */
+.contact {
+    background-color: #173B35;
+    color: #FFFFFF;
+    padding: 40px 20px;
+}
