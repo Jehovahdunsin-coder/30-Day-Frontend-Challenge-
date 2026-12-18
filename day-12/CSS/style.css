@@ -136,6 +136,51 @@ video {
     border-radius: 8px;
    
 }
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 11px;
+    margin-top: 7px;
+    border: 1px solid #CCCCCC;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* BUTTON */
+
+button {
+    background-color: #183B56;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin-top: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #183B56;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 0;
+}
 
 /* =========================
    FOOTER
