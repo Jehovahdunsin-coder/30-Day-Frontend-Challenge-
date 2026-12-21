@@ -82,4 +82,68 @@ body {
     flex: 1;
 }
 
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 40vh;
+    }
+
+    .services {
+        flex-direction: column;
+    }
+
+    .practice-container {
+        margin: 15px;
+    }
+}
+
+/* About Section */
+.about-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 50px;
+    background-color: white;
+    margin: 30px;
+    border-radius: 12px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 10px;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    .about-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+    }
+}
+
+
 
