@@ -1,1 +1,50 @@
-
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0 auto; padding: 0; max-width: 1000px;
+  background-color: #ffffff; color: #222222;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px; line-height: 1.5;
+}
+header { padding: 8px 20px; border-bottom: 1px solid #cccccc; }
+header p { margin: 0; font-size: 13px; }
+section { padding: 25px 20px; border-bottom: 1px solid #cccccc; }
+h1 { font-size: 27px; line-height: 1.25; margin: 10px 0; }
+h2 { font-size: 17px; margin: 0 0 10px; }
+h3 { font-size: 15px; }
+p { font-size: 12px; margin: 8px 0 15px; color: #555555; }
+nav { margin-top: 18px; }
+nav a { color: #222222; text-decoration: none; font-size: 11px; }
+nav a:hover { text-decoration: underline; }
+video, section figure img { display: block; width: 100%; border-radius: 10px; }
+video { background-color: #aebbc9; aspect-ratio: 16 / 9; }
+figure { margin: 0; }
+figure img { background-color: #aebbc9; }
+figcaption { font-size: 11px; color: #666666; margin-top: 8px; }
+hr { border: none; border-top: 1px solid #cccccc; margin: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 11px; text-align: center; }
+th, td { border: 1px solid #777777; padding: 8px 5px; }
+th { font-weight: bold; }
+form { width: 100%; max-width: 450px; }
+form label { font-size: 11px; }
+form input[type="text"], form input[type="email"], form input[type="tel"], form select {
+  width: 100%; padding: 9px; border: 1px solid #cccccc; font-size: 11px; background-color: #ffffff;
+}
+form textarea { width: 100%; padding: 10px; border: 1px solid #cccccc; font-family: Arial, sans-serif; font-size: 11px; }
+form input[type="radio"], form input[type="checkbox"] { accent-color: #555555; }
+form p { font-size: 11px; font-weight: bold; margin-bottom: 8px; }
+form button { width: 130px; padding: 9px; border: none; background-color: #aaaaaa; color: white; cursor: pointer; font-size: 11px; }
+form button:hover { background-color: #777777; }
+footer { padding: 25px 20px; }
+footer h3 { font-size: 14px; }
+footer ul { padding-left: 18px; }
+footer li { font-size: 11px; margin-bottom: 7px; }
+footer a { color: #333333; text-decoration: none; }
+footer p { font-size: 10px; }
+@media (max-width: 480px) {
+  section { padding: 22px 16px; }
+  h1 { font-size: 24px; }
+  h2 { font-size: 16px; }
+  table { font-size: 9px; }
+  th, td { padding: 6px 3px; }
+}
