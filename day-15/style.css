@@ -61,3 +61,25 @@ body {
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
 }
 
+/* Flexbox Practice */
+.practice-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    background-color: #e0e8e3;
+    padding: 20px;
+    min-height: 150px;
+    margin: 30px;
+}
+
+.practice-box {
+    background-color: #236b4b;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    flex: 1;
+}
+
+
