@@ -100,3 +100,17 @@ grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     background-color: #176b45;
     color: white;
 }
+/* Responsive page layout */
+@media (max-width: 600px) {
+
+    .page-layout {
+        grid-template-columns: 1fr;
+
+        grid-template-areas:
+            "header"
+            "sidebar"
+            "main"
+            "footer";
+    }
+
+}
