@@ -1,4 +1,84 @@
+:root {
+    --primary-color: #2563eb;
+    --secondary-color: #1e293b;
+    --background-color: #f4f7fb;
+    --text-color: #333333;
+    --card-background: #ffffff;
+    --transition-speed: 0.3s;
+}
+/* Hover effect for navigation links */
+nav a:hover {
+    color: var(--primary-color);
+    text-decoration: underline;
+}
 
+/* Hover effect for buttons */
+button:hover {
+    background-color: var(--secondary-color);
+    color: white;
+    cursor: pointer;
+}
+
+/* Hover effect for cards */
+.card:hover {
+    transform: translateY(-5px);
+}
+/* Hover effect for navigation links */
+nav a:hover {
+    color: var(--primary-color);
+    text-decoration: underline;
+}
+
+/* Hover effect for buttons */
+button:hover {
+    background-color: var(--secondary-color);
+    color: white;
+    cursor: pointer;
+}
+
+/* Hover effect for cards */
+.card:hover {
+    transform: translateY(-5px);
+}
+/* Focus-visible effect */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--primary-color);
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+/* Active effect for buttons */
+button:active {
+    transform: scale(0.95);
+}
+
+/* Active effect for links */
+nav a:active {
+    color: var(--secondary-color);
+}
+/* Transform effects */
+
+/* Move an element upwards */
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Enlarge an image slightly */
+img:hover {
+    transform: scale(1.05);
+}
+
+/* Rotate an icon */
+.icon:hover {
+    transform: rotate(10deg);
+}
+/* Card hover shadow effect */
+.card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transform: translateY(-5px);
+}
 /* =========================
    GENERAL STYLING
 ========================= */
