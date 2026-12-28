@@ -60,3 +60,411 @@ button {
     cursor: pointer;
 }
 
+/* =================================
+   8. NAVIGATION BAR
+================================= */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: var(--white);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+}
+
+/* Website Logo */
+.logo {
+    font-family: var(--heading-font);
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+/* Hover Effect */
+.nav-links a:hover {
+    color: var(--primary-color);
+}
+
+/* =================================
+   9. HERO SECTION
+================================= */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 7%;
+
+    background: linear-gradient(
+        rgba(255, 250, 247, 0.85),
+        rgba(232, 197, 204, 0.75)
+    ),
+    url('../images/hero.jpg');
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* Hero Content */
+.hero-content {
+    max-width: 750px;
+}
+
+/* Main Heading */
+.hero h1 {
+    font-size: clamp(36px, 6vw, 65px);
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+/* Hero Paragraph */
+.hero p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    color: var(--text-color);
+}
+
+/* Hero Button */
+.hero-btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 14px 30px;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+/* Button Hover */
+.hero-btn:hover {
+    background-color: #632638;
+    transform: translateY(-3px);
+}
+
+/* =================================
+   10. SERVICES / COLLECTIONS
+================================= */
+
+.services {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+/* Section Heading */
+.services h2 {
+    font-size: 36px;
+    color: var(--primary-color);
+    margin-bottom: 45px;
+}
+
+/* Services Container */
+.service-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+/* Individual Service Cards */
+.service-card {
+    flex: 1 1 250px;
+    max-width: 350px;
+    background-color: var(--white);
+    padding: 35px 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Card Heading */
+.service-card h3 {
+    font-size: 23px;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+/* Card Paragraph */
+.service-card p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--text-color);
+}
+
+/* Card Hover Effect */
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* =================================
+   11. FASHION GALLERY
+================================= */
+
+.gallery {
+    padding: 80px 7%;
+    text-align: center;
+    background-color: #fff3f3;
+}
+
+/* Gallery Heading */
+.gallery h2 {
+    font-size: 36px;
+    color: var(--primary-color);
+    margin-bottom: 40px;
+}
+
+/* Gallery Grid Container */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Gallery Images */
+.gallery-container img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+/* Image Hover Effect */
+.gallery-container img:hover {
+    transform: scale(1.04);
+}
+
+/* =================================
+   12. CONTACT SECTION
+================================= */
+
+.contact {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+/* Contact Heading */
+.contact h2 {
+    font-size: 36px;
+    color: var(--primary-color);
+    margin-bottom: 35px;
+}
+
+/* Contact Form */
+.contact form {
+    max-width: 550px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Input Fields and Textarea */
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-family: var(--body-font);
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Focus Effects */
+.contact input:focus,
+.contact textarea:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 6px rgba(139, 58, 80, 0.2);
+}
+
+/* Textarea */
+.contact textarea {
+    resize: vertical;
+}
+
+/* Submit Button */
+.contact button {
+    padding: 15px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+/* Button Hover */
+.contact button:hover {
+    background-color: #632638;
+}
+
+/* =================================
+   14. RESPONSIVE DESIGN
+================================= */
+
+/* TABLET SCREEN */
+@media (max-width: 1024px) {
+
+    .navbar {
+        padding: 18px 4%;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .gallery-container img {
+        height: 280px;
+    }
+}
+
+/* MOBILE SCREEN */
+@media (max-width: 768px) {
+
+    /* Navigation */
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* Hero */
+    .hero {
+        min-height: 70vh;
+        padding: 50px 5%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    /* Services */
+    .service-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .service-card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    /* Gallery */
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-container img {
+        height: 300px;
+    }
+
+    /* Contact */
+    .contact form {
+        width: 100%;
+    }
+}
+
+/* =================================
+   15. FINAL POLISH AND INTERACTIONS
+================================= */
+
+/* Navigation Link Animation */
+.nav-links a {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background-color: var(--primary-color);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* Image Hover Effect */
+.gallery-container img {
+    cursor: pointer;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.gallery-container img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Button Hover Effect */
+.hero-btn,
+.contact button {
+    transition: all 0.3s ease;
+}
+
+.hero-btn:hover,
+.contact button:hover {
+    transform: translateY(-3px);
+}
+
+/* Keyboard Focus Accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--secondary-color);
+    outline-offset: 3px;
+}
+
+/* Selection Colour */
+::selection {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+
+
