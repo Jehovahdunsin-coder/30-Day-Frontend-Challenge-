@@ -1,1 +1,62 @@
 
+/* =================================
+   DAY 19 - JADE'S CLOSET
+   CSS FOUNDATION
+================================= */
+
+/* 1. CSS Variables */
+:root {
+    --primary-color: #8b3a50;
+    --secondary-color: #e8c5cc;
+    --background-color: #fffaf7;
+    --text-color: #333333;
+    --white: #ffffff;
+
+    --heading-font: 'Playfair Display', serif;
+    --body-font: 'Poppins', sans-serif;
+}
+
+/* 2. Box Sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 3. Base Styling */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--body-font);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* 4. Headings */
+h1,
+h2,
+h3 {
+    font-family: var(--heading-font);
+}
+
+/* 5. Images */
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* 6. Links */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* 7. Buttons */
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
